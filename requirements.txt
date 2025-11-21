@@ -1,0 +1,32 @@
+# PuTTY Configuration Exporter - Dependencies
+# ==========================================
+
+# Core dependencies for PuTTY configuration export
+python-dotenv==1.0.0        # Environment variable management
+
+# Standard library modules used (no additional installation needed):
+# - winreg (Windows Registry access)
+# - json (JSON serialization)
+# - os (Operating system interface)
+# - sys (System-specific parameters)
+# - datetime (Date and time handling)
+# - typing (Type hints)
+# - urllib.parse (URL parsing utilities)
+# - logging (Logging facility)
+# - argparse (Command-line argument parsing)
+
+# Optional dependencies for enhanced functionality
+# colorama==0.4.6            # Cross-platform colored terminal text (uncomment if needed)
+# rich==13.7.0               # Rich text and beautiful formatting (uncomment if needed)
+
+# Development dependencies (uncomment for development environment)
+# pytest==7.4.3             # Testing framework
+# pytest-cov==4.1.0         # Coverage plugin for pytest
+# black==23.11.0             # Code formatter
+# flake8==6.1.0              # Linting tool
+# mypy==1.7.1                # Static type checker
+
+# For packaging and distribution (uncomment if planning to distribute)
+# setuptools==69.0.0         # Package development
+# wheel==0.42.0              # Wheel package format
+# twine==4.0.2               # Tool for uploading packages to PyPI
